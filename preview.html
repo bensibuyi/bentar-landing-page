@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bentar - Bushbuckridge Hile Kaya</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.95)),
+                  url('instagram_post.png') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero-content {
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      color: #f7c948;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin: 10px 0;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 35px;
+      background: #1db954;
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin: 10px;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      background: #17a74a;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid #fff;
+    }
+
+    /* VIRAL COUNTER */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+      font-size: 1rem;
+      color: #aaa;
+    }
+
+    /* PLAYER */
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 500px;
+      height: 300px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    /* SHARE */
+    .share-buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 30px;
+      background: #222;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .share-buttons a:hover {
+      background: #1db954;
+    }
+
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Bentar</h1>
+      <h2>Bushbuckridge Hile Kaya</h2>
+      <p class="tagline">🔥 The sound everyone is talking about</p>
+
+      <a href="https://open.spotify.com/album/6nePCxKmEOBTgSMqByvfbF" target="_blank" class="btn">
+        ▶ Listen Now
+      </a>
+
+      <a href="#player" class="btn btn-secondary">
+        🎧 Preview
+      </a>
+
+      <!-- SOCIAL PROOF -->
+      <div class="stats">
+        <div>🔥 Trending</div>
+        <div>🎧 New Release</div>
+        <div>🌍 Global Vibes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYER -->
+  <section class="section" id="player">
+    <h2>🎧 Play It Now</h2>
+
+    <iframe 
+      src="https://open.spotify.com/embed/album/6nePCxKmEOBTgSMqByvfbF"
+      allow="autoplay; encrypted-media">
+    </iframe>
+  </section>
+
+  <!-- VIRAL HOOK -->
+  <section class="section">
+    <h2>Why Everyone Is Playing This 🔥</h2>
+    <p>
+      A fusion of culture, rhythm, and modern sound straight from Bushbuckridge.
+      Once you hear it… you won’t replay anything else.
+    </p>
+  </section>
+
+  <!-- SHARE SECTION -->
+  <section class="section">
+    <h2>🚀 Share the Vibe</h2>
+
+    <div class="share-buttons">
+      <a href="https://wa.me/?text=Listen%20to%20this%20🔥%20https://open.spotify.com/album/6nePCxKmEOBTgSMqByvfbF" target="_blank">
+        WhatsApp
+      </a>
+
+      <a href="https://twitter.com/intent/tweet?text=🔥%20Now%20listening%20to%20Bentar&url=https://open.spotify.com/album/6nePCxKmEOBTgSMqByvfbF" target="_blank">
+        Twitter
+      </a>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section">
+    <h2>Don’t Miss Out</h2>
+    <a href="https://open.spotify.com/album/6nePCxKmEOBTgSMqByvfbF" target="_blank" class="btn">
+      🎧 Open in Spotify
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Bentar • All Rights Reserved
+  </footer>
+
+</body>
+</html>
